@@ -6,6 +6,18 @@ author = 'csnagu'
 
 個人で制作したアプリケーションとツールです。
 
+## しおりメモ
+
+調べものの途中で気づいたことを、ブラウザのタブグループに残せるメモです。ログインせずに使えて、同じリンクをスマホで開けば続きを書けます。
+
+{{< card
+    url="https://shiori.nagu.dev/"
+    image="/images/works-shiori.png"
+    alt="しおりメモの紹介ページと、京都旅行の予定を書いたメモの例"
+    title="しおりメモ"
+    desc="パソコンとスマホで同じメモを開けるWebアプリ"
+>}}
+
 ## おみくじ / Omikuzi
 
 おみくじを引いて運試しできるWebアプリです。
@@ -34,18 +46,6 @@ author = 'csnagu'
 
 [GitHub: visual-diff](https://github.com/csnagu/visual-diff)
 
-## mogu.day
-
-毎日の食事を少ない操作で記録し、PFCを見ながら調整できるアプリです。
-
-{{< card
-    url="https://app.mogu.day/"
-    image="/images/works-moguday.png"
-    alt="Simple Meal TrackingとPlan. Eat. Adjust.が表示されたmogudayの紹介画像"
-    title="mogu.day"
-    desc="食事を記録し、PFCを見ながら調整するアプリ"
->}}
-
 ## ffh
 
 SSH設定や外部プロバイダから接続先を集約し、あいまい検索でSSH接続できるCLIです。
@@ -60,3 +60,7 @@ $ ffh
 ```
 
 [GitHub: ffh](https://github.com/csnagu/ffh)
+
+## mogu.day
+
+毎日の食事を記録し、たんぱく質・脂質・炭水化物のバランスを確認できるアプリでした。サービスは終了しました。
